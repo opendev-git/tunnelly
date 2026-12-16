@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "name": "Tunnelly - Onion Proxy",
+  "version": "1.0.1",
+  "description": "Route your browser through a local SOCKS5 proxy with WebRTC IP leak limits.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{4e0b77d3-15f2-43f8-8988-8c9aff2a1f37}",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"],
+        "optional": ["personallyIdentifyingInfo"]
+      }
+    }
+  },
+  "permissions": ["proxy", "storage", "privacy"],
+  "optional_permissions": ["https://api.ipify.org/*"],
+  "content_security_policy": "script-src 'self'; object-src 'self'",
+  "icons": {
+    "48": "icons/shield-off.png",
+    "128": "icons/extension-icon.png"
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+  "browser_action": {
+    "default_title": "Tunnelly - Onion Proxy",
+    "default_icon": "icons/shield-off.png",
+    "default_popup": "popup.html"
+  }
+}
